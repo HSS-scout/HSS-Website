@@ -2,7 +2,7 @@ import { ageGroupCardContentType } from "@/types/types";
 
 export const ageGroupCardContent:ageGroupCardContentType[] = [
 
-  {
+{
     id: "familjescouter",
     title: "Familjescouter",
     ageGroup: "Ungascouter",
@@ -16,15 +16,15 @@ export const ageGroupCardContent:ageGroupCardContentType[] = [
     info_block_five: "I Familjescouting är det relationen mellan barnet och den vuxne som ska få utvecklas. I varje kår får man själv sätta riktlinjer för om det kan vara flera barn per vuxen och om man även vill inkludera äldre syskon.",
     info_block_six: "",
     meetings: "Träffas på fredagar",
-    colourSchemeBorder: "border-sjohumlor-primary",
-    colourSchemeBorderSecondary: "border-sjohumlor-accent",
-    colourSchemeBorderTertiary: "border-sjohumlor-secondary",
-    colourSchemePrimary: "bg-sjohumlor-primary",
-    colourSchemeSecondary: "bg-sjohumlor-secondary",
-    colourSchemeTertiary: "bg-sjohumlor-tertiary",
-    colourSchemeAccent: "bg-sjohumlor-accent",
-    colourSchemeAccentSecondary: "border-sjohumlor-accent-secondary",
-    colourSchemeAccentSurface: "bg-sjohumlor-surface",
+    colourSchemeBorder: "border-familjescouterna-primary",
+    colourSchemeBorderSecondary: "border-familjescouterna-accent",
+    colourSchemeBorderTertiary: "border-familjescouterna-secondary",
+    colourSchemePrimary: "bg-familjescouterna-primary",
+    colourSchemeSecondary: "bg-familjescouterna-secondary",
+    colourSchemeTertiary: "bg-familjescouterna-tertiary",
+    colourSchemeAccent: "bg-familjescouterna-accent",
+    colourSchemeAccentSecondary: "border-familjescouterna-accent-secondary",
+    colourSchemeAccentSurface: "bg-familjescouterna-surface",
     colourSchemeHover: "hover:bg-[#444444]",
     colourSchemeActive: "active:bg-[#444444]",
     icon: "familjescout_logo.png",
