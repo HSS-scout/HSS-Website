@@ -55,7 +55,7 @@ const ActivityFeature = () => {
             )}
             <Image
               className="hidden h-auto w-full object-cover object-top mt-6 lg:mt-0 md:block lg:max-w-87.5 rounded-md border border-accent"
-              src="/images/Body/home_body1.png"
+              src="/images/Body/landing_image_1.jpg"
               alt=""
               height={1000}
               width={1000}
@@ -65,7 +65,7 @@ const ActivityFeature = () => {
       </article>
       <Image
         className="h-auto pb-0 w-full card pl-0 pr-0 pt-0 rounded-none object-cover object-top lg:rounded-md lg:border lg:border-accent lg:mt-0 md:hidden"
-        src="/images/Body/home_body1.png"
+        src="/images/Body/landing_image_1.jpg"
         alt=""
         height={1000}
         width={1000}

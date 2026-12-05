@@ -25,7 +25,6 @@ export type ageGroupCardContentType = {
   colourSchemeActive: string,
   icon: string,
   image: string,
-  price: string,
   apply: string
 }
 
@@ -145,14 +144,6 @@ export type FaqProps = {
   contentKey: string
 }
 
-export type aretIHssContentType = {
-  title: string,
-  icon: string,
-  months: {
-    subtitle: string,
-    info: string
-  }[]
-}
 
 export type historyHSSContentType = {
   info: string
